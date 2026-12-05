@@ -128,3 +128,7 @@ patch above.
 ## License
 
 BSD-3-Clause. See LICENSE.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
